@@ -1,0 +1,11 @@
+{
+  "name": "greenroom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A focused workspace for writing structured comedy.",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
